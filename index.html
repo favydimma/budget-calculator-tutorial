@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Budget Calculator Tutorial</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- This is where we did the title for the project -->
+    <div class="title-container">
+        <h1 class="main-title">Budget Calculator Tutorial</h1>
+        <p class="title-para">Track your income and expenses to see where you stand</p>
+    </div>
+
+    <!-- This is the section for Income -->
+    <section class="income-container">
+        <!-- This is the income title and subtitle -->
+        <div class="income-title-container">
+            <div class="green-dot"></div>
+            <h1 class="income-title">Income</h1>
+        </div>
+        <div class="income-subtitles">
+            <p class="income-desc">Description</p>
+            <span class="income-amount">Amount ($)</span>
+        </div>
+
+        <!-- This is the table for the income sources -->
+
+        <div class="income-table">
+            <div class="income-content">
+                <h2 class="income-salary">Salary</h2>
+                <h2 class="income-amount">3000</h2>
+                <span class="cancel">x</span>
+            </div>
+
+            <!-- This is the income content -->
+            <div class="income-content">
+                <h2 class="income-salary">Freelance</h2>
+                <h2 class="income-amount">500</h2>
+                <span class="cancel">x</span>  
+            </div>
+
+            <button>+ Add income Source</button>
+        </div>
+        </div>
+
+    </section>
+          <!--This is the section for Expenses -->
+           <section class="expenses-container">
+            <div class="expenses-title-container">
+                <div class="red-dot"></div>
+                <h1 class="expenses-title">Expenses</h1>
+            </div>
+
+            <div class="expenses-subtitles">
+                <p class="expenses-desc">Description</p>
+                <span class="expenses-amount">Amount ($)</span>
+            </div>
+
+            <div class="expense-table">
+                <div class="expense-content">
+                   <h2 class="expense-rent">Rent</h2> 
+                   <h2 class="expense-Amount">1200</h2>
+                   <span class="cancel">x</span>
+                </div>
+
+                <div class="expense-content">
+                    <h2 class="expense-rent">Groceries</h2>
+                    <h2 class="expense-amount">300</h2>
+                    <span class="cancel">x</span>
+                </div>
+                 <div class="expense-content"> 
+                    <h2 class="expense-rent">Transport</h2>
+                    <h2 class="expense-amount">150</h2>
+                    <span class="cancel">x</span>
+                </div>
+                </div>
+                     <button>+ Add expense</button>
+             </div>
+           
+            </section>
+
+            <section class="summary-container">
+             <div class="sum">
+                <h1>Summary</h1>
+             </div>
+             <!-- // This is the summary section where we will calculate the total income, total expenses and balance -->
+                
+             <div class="content">
+               <div class="sum-content1">
+                    <h3 class="sum-1">TOTAL INCOME</h3>
+                    <h1 class="sum-amount">$3,500.00</h1>
+               </div>
+
+                 <div class="sum-content2">
+                    <h3 class="sum-1">TOTAL EXPENSES</h3>
+                    <h1 class="sum-amount2">$1,650.00</h1>
+                </div>
+                 
+                <div class="sum-content3">
+                    <h3 class="sum-1" >BALANCE</h3>
+                    <h1 class="sum-amount3">$1,850.00</h1>
+                 </div>
+             </div>
+                 <!-- This is th section for expenses and income -->
+                 <div class="exp & inc">
+                    <div class="range">
+                  <h3 class="budget">EXPENSES VS INCOME</h3>
+                  <h3 class="percent">47%</h3>
+                  </div>
+                    <!-- This is the range for the expenses vs income -->
+                     <div class="line">
+                    <div class="halfline"></div>
+                    <div class="The end">
+                        <h3 class="conculsion">
+                     <span class="material-symbols-outlined">check_small </span>
+                     You have $1,850.00 left over this period. Great job!</h3>
+                    </div>
+                </div>
+                 </div>
+                  
+            </section>
+                </div>
+             
+    <script src="index.js"></script>
+</body>
+
+</html>
